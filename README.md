@@ -43,6 +43,9 @@
 - [中国大陆部分数据](https://www.aliyundrive.com/s/bADcdkdVVWw)
 - [中国台湾省部分数据](https://www.aliyundrive.com/s/4wnHse2rzoh)
 
+#### 数据集
+- [xView 是最大的公开航拍图像数据集之一](https://www.kaggle.com/datasets/hassanmojab/xview-dataset?resource=download)
+
 #### 使用
 - 在此目录下新建 `mapdata` 文件夹
 - 将下载的数据放入该文件夹下
